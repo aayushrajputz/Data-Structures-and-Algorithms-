@@ -11,7 +11,7 @@ function nextGreaterEl(nums) {
 
         }
         if (i < n) {
-            return stack.push(i)
+            stack.push(i)
         }
     }
     return res
